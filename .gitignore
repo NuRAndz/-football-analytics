@@ -17,3 +17,16 @@ __pycache__/
 
 # Environment Variables
 .env
+.env.*
+!.env.example
+
+# Local credentials and Cloud SDK state
+*.json
+*.pem
+*.p12
+*.key
+.gcloud/
+gcloud/
+credentials/
+secrets/
+*.db
